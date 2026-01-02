@@ -1,6 +1,6 @@
 $TTL 3600
 
-example.com. IN SOA dns01.dexample.com. domain-admin.example. (
+example.com. IN SOA dns01.dexample.com. domain-admin.example.com. (
                         SERIALNO      ; YYYYMMDDVV Serial
                         10800           ; Refresh
                         3600            ; Retry
